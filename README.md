@@ -11,7 +11,7 @@ Initialize your LineageOS workspace:
 
 Clone both this and the patches repos:
 
-    git clone https://github.com/vamah09/lineageos-21_patches_unified -b lineage-21-td
+    git clone https://github.com/vamah09/lineageos-21_build_unified -b lineage-21-td
     git clone https://github.com/vamah09/lineageos-21_patches_unified lineage_patches_unified -b lineage-21-td
 
 Finally, start the build script - for example, to build for all supported archs:
